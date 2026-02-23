@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Barsana Properties - Buy Dream Home in Agra{% endblock %}</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
+        .navbar { background-color: #003580; padding: 1rem 0; }
+        .navbar-brand { font-weight: 700; color: #fff !important; font-size: 1.5rem; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&q=80&w=1600') no-repeat center center; background-size: cover; height: 400px; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+        .hero h1 { font-size: 3.5rem; font-weight: 700; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .property-card { border: none; transition: transform 0.3s, box-shadow 0.3s; border-radius: 12px; overflow: hidden; }
+        .property-card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.15); }
+        .property-card .price { color: #003580; font-weight: 700; font-size: 1.25rem; }
+        .btn-primary { background-color: #003580; border: none; padding: 0.7rem 1.5rem; }
+        .btn-primary:hover { background-color: #00255a; }
+        .footer { background-color: #1c1c1c; color: #aaa; padding: 3rem 0; margin-top: 5rem; }
+        .footer h5 { color: #fff; font-weight: 600; }
+        .contact-number { font-size: 1.1rem; font-weight: 600; color: #ffc107; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="/">
+                {% load static %}
+                <img src="{% static 'images/logo.jpg' %}" alt="Barsana Properties Logo" height="50" class="me-2 rounded shadow-sm">
+                <span>BARSANA PROPERTIES</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="{% static 'colony_map.pdf' %}" target="_blank">Colony Map</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    {% block content %}
+    {% endblock %}
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>About Barsana Properties</h5>
+                    <p>We are dedicated to helping you find your dream home in the historic city of Agra. Trust, quality, and transparency are our core values.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/" class="text-decoration-none text-secondary">View All Properties</a></li>
+                        <li><a href="/admin" class="text-decoration-none text-secondary">Admin Login</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact Us</h5>
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="{% static 'images/mohit_kumar.png' %}" alt="Mohit Kumar" width="60" height="60" class="rounded-circle me-3 shadow-sm border border-2 border-warning" style="object-fit: cover;">
+                        <div>
+                            <p class="mb-0 fw-bold text-white">Mohit Kumar</p>
+                        </div>
+                    </div>
+                    <p>Office: Agra, Uttar Pradesh, India</p>
+                    <p>Sales: <a href="tel:+917351936568" class="text-decoration-none"><span class="contact-number">+91 7351936568</span></a></p>
+                </div>
+            </div>
+            <hr class="mt-4 border-secondary">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Barsana Properties. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+web: gunicorn barsana_site.wsgi
